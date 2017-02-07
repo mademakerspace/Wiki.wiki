@@ -14,4 +14,4 @@ MADE is located in the Lehmann factory- an old industrial building in the heart 
 - WiFi, printer and scanner
 
 ## Our Mission
-Our organization is a cultural non-profit association. Membership payments are used to pay the rent and for the maintenance of the space equipment. [[Read more about becoming a member|Members]]
+Our organization is a cultural non-profit association. Membership payments are used to pay the rent and for the maintenance of the space equipment. [[Read more about becoming a member|Membership]]
