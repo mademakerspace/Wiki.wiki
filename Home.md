@@ -1,3 +1,4 @@
+![Made_logo](https://github.com/mademakerspace/Wiki/blob/master/img/big.jpg)
 # Welcome to the Made Makerspace wiki!
 Here you can find useful information about our makerspace, our mission, our members, and much more!
 
