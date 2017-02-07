@@ -14,4 +14,4 @@ All members have the right to...
 - invite a friend to visit/use the space for a reasonable amount of time
 
 ## I'm in! How do I become a member?
-What does it take to become a member of Made? Firstly, you need to come visit us at Made! Then, you have to fill our the  You have to pay the monthly membership fee of 35 euros, follow the guidelines, and adhere to the rules of the makerspace. That's it! Pretty easy, eh?
+What does it take to become a member of Made? Firstly, you need to come visit us at Made! Then, you have to [fill our sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSc02Qc-H2hVYKcECMNsmsjmWIdgwXMNY9KJg4bx4dGOKy0Gzw/viewform) which we will use to register you in our database. You have to pay the monthly membership fee of 35 euros, follow the guidelines, and adhere to the rules of the makerspace. That's it! Pretty easy, eh?
