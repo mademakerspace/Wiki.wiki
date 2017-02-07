@@ -1,5 +1,17 @@
 # About Membership
 Made has members from all different walks of life; graphic designers, scientists, artists, engineers, musicians, architects, programmers, unemployed, and much more! We have members from many different countries and most of us speak several languages- our community is as knowledgeable as it is diverse!
 
-## How do I become a member?
-What does it take to become a member of Made? You have to be ....
+# Join Us!
+Do you have a pet project that you've been delaying for ages, or an idea that has been knocking around your brain for far too long? Made is always looking for new recruits! It doesn't matter what your background is or how much you know, as long as you have the right attitude.
+
+## Membership benefits 
+All members have the right to...
+- use the tools, unclaimed i.e. spare materials, and the common space
+- attend member meetings and participate in discussions/votes
+- store a *labeled* box of personal materials in the space
+- keep *labeled* food/drinks in the refrigerator
+- plan workshops (free or paid) in the makerspace
+- invite a friend to visit/use the space for a reasonable amount of time
+
+## I'm in! How do I become a member?
+What does it take to become a member of Made? Firstly, you need to come visit us at Made! Then, you have to fill our the  You have to pay the monthly membership fee of 35 euros, follow the guidelines, and adhere to the rules of the makerspace. That's it! Pretty easy, eh?
