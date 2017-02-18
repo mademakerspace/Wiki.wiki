@@ -25,4 +25,4 @@
 -[Checklist for New Members]((Resources-for-Members#checklist-for-new-members)
 - [Communication](Resources-for-Members#communication)
 - [Where to Buy Stuff](Resources-for-Members#where-to-buy-stuff)
-- [Guides and Tutorials](Resources-for-Members#guides-and-tutorials)
+- [Equipment Guides and Tutorials](Resources-for-Members#equipment-guides-and-tutorials)
