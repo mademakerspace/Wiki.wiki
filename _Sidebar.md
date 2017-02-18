@@ -8,10 +8,11 @@
 - [Contact Us](About-Made#contact-us)
 
 **Membership**
-
-- [[Become a Member]]
-- [[Membership Rights]]
-- [[New Member FAQs]]
+- [About Made Members](Membership#about-made-members)
+- [Membership Benefits](Membership#membership-benefits)
+- [Types of Membership](Membership#types-of-membership)
+- [Become a Member](Membership#become-a-member)
+- [New Member FAQs](Membership#new-member-faqs)
 
 **Policies and Rules**
 
