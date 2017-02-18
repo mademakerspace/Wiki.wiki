@@ -1,6 +1,6 @@
 **About Made**
 
-- [[Our Space]]
+- [Introduction to Made](#About-Made)
 - [[Location]]
 - [[Tools and Equipment]]
 - [[Frequently Asked Questions]]
