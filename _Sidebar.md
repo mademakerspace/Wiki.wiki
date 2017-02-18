@@ -16,13 +16,13 @@
 
 **Policies and Rules**
 
-- [[Made Policies]]
-- [[Running a Workshop]]
-- [[Using the Equipment]]
-- [[General Rules]]
+- [Made Policies](Policies-and-Rules#made-policies)
+- [Running a Workshop](Policies-and-Rules#running-a-workshop)
+- [Using the Equipment](Policies-and-Rules#using-the-equipment)
+- [General Rules](Policies-and-Rules#general-rules)
 
 **Resources for Members**
-
-- [[Communication]]
-- [[Where to Buy Stuff]]
-- [[Guides and Tutorials]]
+-[Checklist for New Members]((Resources-for-Members#checklist-for-new-members)
+- [Communication](Resources-for-Members#communication)
+- [Where to Buy Stuff](Resources-for-Members#where-to-buy-stuff)
+- [Guides and Tutorials](Resources-for-Members#guides-and-tutorials)
