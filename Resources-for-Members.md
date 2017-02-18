@@ -1,6 +1,5 @@
 # Communication
-
- Made members use several channels to communicate with each other:
+Made members use several ways to communicate with each other, but the main channels are: Whatsapp, Google Group forum, and Trello. Members are encouraged to participate in discussions and to search through old posts before starting a new thread. As we have an international community here at Made, you can write in whichever language is most comfortable for you!
 ## MADEbcn Whatsapp Group
 **Time-sensitive communications** should be sent via our **Whatsapp Group**. 
 Examples: *"When is somebody going to open Made today?" "Has anyone seen the [tool]?" "We're doing something cool on [date|time]; you are invited!"*
