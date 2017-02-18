@@ -7,7 +7,7 @@ Do you have a pet project that you've been delaying for ages, or an idea that ha
 ## Membership benefits 
 All members have the right to...
 - use the tools, unclaimed i.e. spare materials, and the common space
-- attend member meetings and participate in discussions/votes
+- attend [member meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings) and participate in discussions/votes
 - store a *labeled* box of personal materials in the space
 - keep *labeled* food/drinks in the refrigerator
 - plan workshops (free or paid) in the makerspace
