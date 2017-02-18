@@ -1,25 +1,25 @@
 # Communication
 Made members use several ways to communicate with each other, but the main channels are: Whatsapp, Google Group forum, and Trello. Members are encouraged to participate in discussions and to search through old posts before starting a new thread. As we have an international community here at Made, you can write in whichever language is most comfortable for you!
-## MADEbcn Whatsapp Group
-**Time-sensitive communications** should be sent via our **Whatsapp Group**. 
+### MADEbcn Whatsapp Group
+**Time-sensitive communications** should be sent via our *Whatsapp Group*. 
 Examples: *"When is somebody going to open Made today?" "Has anyone seen the [tool]?" "We're doing something cool on [date|time]; you are invited!"*
 
 To join the MADEbcn Whatsapp group, check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is an invitation link. Alternatively, you could nicely ask a veteran member to add you.
 
-## MADE Makerspace Discussion Forum (AKA the Google Group mailing list)
-**Announcements and general questions** should be posted in our **[MADE Makerspace Discussion Forum (AKA the mailing list)](https://groups.google.com/forum/#!forum/made-makerspace)**.
+### MADE Makerspace Discussion Forum (AKA the Google Group mailing list)
+**Announcements and general questions** should be posted in our *[MADE Makerspace Discussion Forum (AKA the mailing list)](https://groups.google.com/forum/#!forum/made-makerspace)*.
 Examples: *"Can someone please lend me some filament for the 3D printer?" "I would like to organize a workshop on [date|time]; is that OK with everybody?" "We have received an offer from [company/organization]; does anyone want to follow up on this?"*
 
 To join the Forum, you must visit [this link](https://groups.google.com/forum/#!forum/made-makerspace) and request to join the Google Group. Your request should be approved within 24h. You can post new threads to the forum by sending an email to made-makerspace@googlegroups.com; please include an informative "Subject" text so that other members can find this thread in the future. 
  
-## Trello
-### Member projects Trello board
-**Project-related comments and questions** can be discussed on our **[Member projects Trello board](https://trello.com/b/epk6qgbY/member-projects)**. See below for instructions on how to use Trello.
+### Trello
+#### Member projects Trello board
+**Project-related comments and questions** can be discussed on our *[Member projects Trello board](https://trello.com/b/epk6qgbY/member-projects)*. See below for instructions on how to use Trello.
 
-### Meeting topics Trello board
-**Topics related to Made policy** can be added to our **[Meeting topics Trello board](https://trello.com/b/0nEPTu2H/meeting-topics)**. These topics will be addressed in the monthly [Member Meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings). See below for instructions on how to use Trello.
+#### Meeting topics Trello board
+**Topics related to Made policy** can be added to our *[Meeting topics Trello board](https://trello.com/b/0nEPTu2H/meeting-topics)*. These topics will be addressed in the monthly [Member Meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings). See below for instructions on how to use Trello.
 
-### How to Use Trello 
+#### How to Use Trello 
 Check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is a Trello invitation link. After you have created a Trello account and accepted the invitation to join the Made Trello Team, you will be able to see Made's private Trello boards and add your own content. For a quick video introduction to Trello, [click here](http://help.trello.com/article/899-getting-started-video-demo).
 ![How to use Trello](https://github.com/mademakerspace/Wiki/blob/master/img/trello%20instructions.png)
 
@@ -29,5 +29,5 @@ If you need to buy something for a project, often times another member has mater
 - **Assorted DIY materials:** [Servei Estacio](http://www.serveiestacio.com/) [  (MAP)](https://www.google.es/maps/place/Servei+Estaci%C3%B3/@41.3915025,2.1644274,15z/data=!4m5!3m4!1s0x0:0xf0301be0daa4d65e!8m2!3d41.3915025!4d2.1644274). Servei Estacio has a huge selection of materials and tools, but it is generally expensive. 
 - **Wood:** [Maderas Fargas](http://www.fustesfargas.com/fustes/) [  (MAP)](https://www.google.es/maps/place/Maderas+Fargas/@41.381603,2.1588768,15z/data=!4m5!3m4!1s0x0:0xdb9cd063ff83b50f!8m2!3d41.381603!4d2.1588768). Maderas Fargas is near the Urgell metro station; they know several Made members and are likely to give you a good price if you say you are a member of Made. They will cut wood to size for you, and you can expect to pay ~15 euros for approximately 10 pieces of 3mm wood (30x60cm) for the laser cutter.
 - **Acrylic:** [Complas](http://www.complasbcn.com/) [  (MAP)](https://www.google.es/maps/place/Complas+-+Barcelona+S.A./@41.3904136,2.1379068,17z/data=!3m1!4b1!4m5!3m4!1s0x12a4987a1929bfe1:0xb40c3a8450b8f3e2!8m2!3d41.3904136!4d2.1401008). Complas is near La Illa; they sell all kinds types of acrylic products. They have a scraps box (small pieces of assorted acrylic sheet) that sell for 1 euro per kilogram; this is a great deal, but there isn't always a good selection.
-- **Electronics:** [Diotronic](http://www.diotronic.com/)[  (MAP)](https://www.google.es/maps/place/Diotronic+S.A./@41.3860032,2.1578922,17z/data=!3m1!4b1!4m5!3m4!1s0x12a4a28c074133cb:0x9e52729133d51a53!8m2!3d41.3860032!4d2.1600862). Diotronic has a large selection of electronic components, tools, microcontrolers, etc. However, expect to pay up to 10 times more than you would if you bought it online... This is a good option if you need something NOW. [Banggood.com](www.banggood.com). Banggood is a Chinese online marketplace with a large variety of items. They offer several shipping options [typically, the standard shipping takes ~1 month]. This is a popular site among members.
-[Ebay.com](www.ebay.com). Instead of using the Spanish version of ebay.es, ebay.com has more selection and lower prices. You will often find items for 50% cheaper on Ebay than anywhere else! However, customer service can be bad, shipping can take over a month, and return policies are generally non-existent.
+- **Electronics:** [Diotronic](http://www.diotronic.com/)[  (MAP)](https://www.google.es/maps/place/Diotronic+S.A./@41.3860032,2.1578922,17z/data=!3m1!4b1!4m5!3m4!1s0x12a4a28c074133cb:0x9e52729133d51a53!8m2!3d41.3860032!4d2.1600862). Diotronic has a large selection of electronic components, tools, microcontrolers, etc. However, expect to pay up to 10 times more than you would if you bought it online... This is a good option if you need something NOW. <br>[Banggood.com](www.banggood.com). Banggood is a Chinese online marketplace with a large variety of items. They offer several shipping options [typically, the standard shipping takes ~1 month]. This is a popular site among members.
+<br>[Ebay.com](www.ebay.com). Instead of using the Spanish version of ebay.es, ebay.com has more selection and lower prices. You will often find items for 50% cheaper on Ebay than anywhere else! However, customer service can be bad, shipping can take over a month, and return policies are generally non-existent.
