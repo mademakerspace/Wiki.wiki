@@ -18,3 +18,6 @@ Do you have a pet project that you've been delaying for ages, or an idea that ha
 What does it take to become a member of Made? Firstly, you need to come visit us at Made! Then, you have to complete our [sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSc02Qc-H2hVYKcECMNsmsjmWIdgwXMNY9KJg4bx4dGOKy0Gzw/viewform).  Then you have to pay the monthly membership fee of 35 euros, which can be paid via Paypal (preferred), bank transfer, BitCoin, or in cash. As long as you pay your dues, follow the guidelines, and adhere to the rules of the makerspace, you're a member. That's it! Pretty easy, eh?
 
 # New Member FAQs #
+
+### I just signed up to Made! What do I do now?
+A good place for you to start is the [New Member Checklist](New-Member-Checklist). This list will help you to become integrated into our community, get ideas for a project, and start making stuff!
