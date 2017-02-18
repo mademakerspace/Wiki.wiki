@@ -22,7 +22,7 @@
 - [General Rules](Policies-and-Rules#general-rules)
 
 **Resources for Members**
--[Checklist for New Members](Resources-for-Members#checklist-for-new-members)
+- [Checklist for New Members](Resources-for-Members#checklist-for-new-members)
 - [Communication](Resources-for-Members#communication)
 - [Where to Buy Stuff](Resources-for-Members#where-to-buy-stuff)
 - [Equipment Guides and Tutorials](Resources-for-Members#equipment-guides-and-tutorials)
