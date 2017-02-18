@@ -12,7 +12,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 
 # The Location #
 
-MADE is located in the Lehmann factory- an old industrial building in the heart of Barcelona which for years has been home to different spaces for designers, artists, and makers. Consell de Cent 159 (Metro L1 Urgell). Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. 
+MADE is located in the Lehmann factory- an old industrial building in the heart of Barcelona which for years has been home to different spaces for designers, artists, and makers. Consell de Cent 159 (Metro L1 Urgell). 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. 
 
 # Tools and Equipment #
 
@@ -33,6 +35,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 
 ### Monday Evening Open Doors ###
 Made opens its doors to the public every Monday evening at 19:00 and again at 20:00. Anyone is welcome to visit the space (for free) to see our space, ask questions, meet the members, make a donation, become a member, or just to and feed your curiosity! We ask that visitors please try to be punctual.
+
 ### Schedule a Visit ###
 If you are unable to attend our recurring tours on Monday evenings, you can send an email to info@made-bcn.org with the subject line:  "Schedule a visit for [date|time]"
 
