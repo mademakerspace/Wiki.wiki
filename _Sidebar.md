@@ -1,6 +1,6 @@
 **About Made**
 
-- [Introduction to Made](#About-Made)
+- [Introduction to Made](About-Made#introduction-to-made)
 - [[Location]]
 - [[Tools and Equipment]]
 - [[Frequently Asked Questions]]
