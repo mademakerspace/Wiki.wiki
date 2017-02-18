@@ -1,8 +1,29 @@
 # Communication
 
  Made members use several channels to communicate with each other:
-**Time-sensitive communications** should be sent via our Whatsapp Group chat. Some examples of topics are: "When is somebody going to open Made today?" "Has anyone seen the [tool]?" "We're doing something cool on [date|time]; you are all invited to come!"
+## MADEbcn Whatsapp Group
+**Time-sensitive communications** should be sent via our **Whatsapp Group**. 
+Examples: *"When is somebody going to open Made today?" "Has anyone seen the [tool]?" "We're doing something cool on [date|time]; you are invited!"*
 
-## Member Meetings
+To join the MADEbcn Whatsapp group, check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is an invitation link. Alternatively, you could nicely ask a veteran member to add you.
 
-Every month (or every other month) the members of Made get together to propose new ideas, discuss the challenges facing the organization, and vote on how we will proceed. Members post the topics that they want to be addressed during the next meeting on our [*Meeting topics* Trello board](https://trello.com/b/0nEPTu2H/meeting-topics). If a topic is not posted on the Trello board before the meeting, it might not be discussed. 
+## [MADE Makerspace Discussion Forum (AKA the Google Group mailing list)](https://groups.google.com/forum/#!forum/made-makerspace)
+**Announcements and general questions** should be posted in our **[MADE Makerspace Discussion Forum (AKA the mailing list)](https://groups.google.com/forum/#!forum/made-makerspace)**.
+Examples: *"Can someone please lend me some filament for the 3D printer?" "I would like to organize a workshop on [date|time]; is that OK with everybody?" "We have received an offer from [company/organization]; does anyone want to follow up on this?"*
+
+To join the Forum, you must visit [this link](https://groups.google.com/forum/#!forum/made-makerspace) and request to join the Google Group. Your request should be approved within 24h. You can post new threads to the forum by sending an email to made-makerspace@googlegroups.com; please include a descriptive and unique "Subject" text so that other members can find this thread in the future. 
+ 
+## Trello
+### [Member projects Trello board](https://trello.com/b/epk6qgbY/member-projects)
+**Project-related comments and questions** can be discussed on our **[Member projects Trello board](https://trello.com/b/epk6qgbY/member-projects)**. See below for instructions on how to use Trello.
+
+### [Meeting topics Trello board](https://trello.com/b/0nEPTu2H/meeting-topics)
+**Topics related to Made policy** can be added to our **[Meeting topics Trello board](https://trello.com/b/0nEPTu2H/meeting-topics)**. These topics will be addressed in the monthly [Member Meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings). See below for instructions on how to use Trello.
+
+### How to Use Trello 
+Check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is a Trello invitation link. After you have created a Trello account and accepted the invitation to join the Made Trello Team, you will be able to see Made's private Trello boards and add your own content. 
+
+
+
+### 
+
