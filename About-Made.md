@@ -1,17 +1,22 @@
 # Introduction to Made #
-Made is a flexible space where artists, designers, inventors, entrepreneurs, creative, engineers, makers, fabbers, and hackers can develop their own projects together. It is organized to facilitate the development of an open distributed learning community, co-production, collaboration, and entrepreneurial activities.
+
+Made is a flexible space where artists, designers, inventors, entrepreneurs, creative, engineers, makers, fabbers, and hackers can develop their own projects together. We facilitate the development of open and distributed learning community, co-production, collaboration, and entrepreneurial activities. Our organization is a cultural non-profit association. Membership payments are used to pay the rent and for the maintenance of the space equipment. 
 
 ### Our Mission ###
-Our organization is a cultural non-profit association. Membership payments are used to pay the rent and for the maintenance of the space equipment. [[Read more about becoming a member|Membership]]
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis.
 
 ### History of Made ###
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. 
 
 # The Location #
+
 MADE is located in the Lehmann factory- an old industrial building in the heart of Barcelona which for years has been home to different spaces for designers, artists, and makers. Consell de Cent 159 (Metro L1 Urgell). Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. 
 
 # Tools and Equipment #
+
+Made has a sizeable collection of hand tools and power tools, as well as some larger equipment.
 - Band saw, disk sander and basic carpentry tools
 - Soldering irons, multimeters, oscilloscopes, microcontrollers (Arduino and more) and electronic components
 - UP 3D Printer Plus EntresD
@@ -20,13 +25,19 @@ MADE is located in the Lehmann factory- an old industrial building in the heart 
 - Laser cutter without SL-530 (50x30cm, 60W)
 - WiFi, printer and scanner
 
-# Frequently Asked Questions (FAQs) #
+# Frequently Asked Questions #
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. Nullam mauris nisi, sagittis nec interdum at, sagittis placerat ligula. Mauris vel justo lectus. Pellentesque risus dolor, viverra eu purus eu, aliquam posuere purus. Vestibulum vitae massa condimentum, ultricies tellus bibendum, sodales magna. Vestibulum scelerisque, ipsum eget sollicitudin ornare, ante justo eleifend nunc, eget gravida dui magna id justo. Cras luctus, nulla quis aliquam consectetur, ligula ante condimentum nibh, nec aliquet mi dui vitae nulla. Morbi est tortor, dictum eu erat sit amet, aliquet consectetur libero. Mauris vehicula neque et vestibulum convallis. Nullam fringilla sollicitudin lorem at hendrerit. Fusce enim nisi, faucibus vel malesuada quis, fermentum id arcu. Etiam feugiat nulla at dolor condimentum hendrerit.
 
 # Visit Us #
+
 ### Monday Evening Open Doors ###
-Every Monday evening at 19:00 and again at 20:00, Made opens its doors to the public. Everyone is welcome to visit the space (for free) to see our space, ask questions, meet the members, make a donation, become a member, or just to and feed your curiosity! We ask that visitors please try to be punctual.
+Made opens its doors to the public every Monday evening at 19:00 and again at 20:00. Anyone is welcome to visit the space (for free) to see our space, ask questions, meet the members, make a donation, become a member, or just to and feed your curiosity! We ask that visitors please try to be punctual.
 ### Schedule a Visit ###
 If you are unable to attend our recurring tours on Monday evenings, you can send an email to info@made-bcn.org with the subject line:  "Schedule a visit for [date|time]"
+
 # Contact Us #
 
+- You can send us an email at info@made-bcn.org
+- You can call us at +34 935 314 044
+- You can send us a letter at  C. Consell de cent, 159 / Escalera izquierda, Principal B / 08015 Barcelona, Spain
