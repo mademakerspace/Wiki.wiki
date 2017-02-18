@@ -22,8 +22,4 @@ To join the Forum, you must visit [this link](https://groups.google.com/forum/#!
 
 ### How to Use Trello 
 Check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is a Trello invitation link. After you have created a Trello account and accepted the invitation to join the Made Trello Team, you will be able to see Made's private Trello boards and add your own content. 
-
-
-
-### 
-
+![How to use Trello](https://github.com/mademakerspace/Wiki/blob/master/img/trello%20instructions.png)
