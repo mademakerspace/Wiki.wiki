@@ -1,10 +1,7 @@
-# About Membership
+# About Made Members
 Made has members from all different walks of life; graphic designers, scientists, artists, engineers, musicians, architects, programmers, unemployed, and much more! We have members from many different countries and most of us speak several languages- our community is as knowledgeable as it is diverse!
 
-# Join Us!
-Do you have a pet project that you've been delaying for ages, or an idea that has been knocking around your brain for far too long? Made is always looking for new recruits! It doesn't matter what your background is or how much you know, as long as you have the right attitude.
-
-## Membership benefits 
+# Membership Benefits #
 All members have the right to...
 - use the tools, unclaimed i.e. spare materials, and the common space
 - attend [member meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings) and participate in discussions/votes
@@ -13,5 +10,11 @@ All members have the right to...
 - plan workshops (free or paid) in the makerspace
 - invite a friend to visit/use the space for a reasonable amount of time
 
-## I'm in! How do I become a member?
+# Types of Membership #
+
+# Become a Member #
+Do you have a pet project that you've been delaying for ages, or an idea that has been knocking around your brain for far too long? Made is always looking for new recruits! It doesn't matter what your background is or how much you know, as long as you have the right attitude.
+
 What does it take to become a member of Made? Firstly, you need to come visit us at Made! Then, you have to complete our [sign-up form](https://docs.google.com/forms/d/e/1FAIpQLSc02Qc-H2hVYKcECMNsmsjmWIdgwXMNY9KJg4bx4dGOKy0Gzw/viewform).  Then you have to pay the monthly membership fee of 35 euros, which can be paid via Paypal (preferred), bank transfer, BitCoin, or in cash. As long as you pay your dues, follow the guidelines, and adhere to the rules of the makerspace, you're a member. That's it! Pretty easy, eh?
+
+# New Member FAQs #
