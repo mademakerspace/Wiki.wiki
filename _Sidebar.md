@@ -21,7 +21,7 @@
 - [[Using the Equipment]]
 - [[General Rules]]
 
-**Member Resources**
+**Resources for Members**
 
 - [[Communication]]
 - [[Where to Buy Stuff]]
