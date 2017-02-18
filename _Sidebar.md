@@ -20,6 +20,7 @@
 - [Running a Workshop](Policies-and-Rules#running-a-workshop)
 - [Using the Equipment](Policies-and-Rules#using-the-equipment)
 - [General Rules](Policies-and-Rules#general-rules)
+- [Member Meetings](Policies-and-Rules#member-meetings)
 
 **Resources for Members**
 - [Checklist for New Members](Resources-for-Members#checklist-for-new-members)
