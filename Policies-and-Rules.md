@@ -1,17 +1,16 @@
-# General rules
-*Be excellent to each other.*
+## Made Policy
+Made is a non-profit organization that 
+The main ideology behind Made's policy is: *Be excellent to each other*. If you suspect that something you are planning would bother the other members, it's probably not something you should do. The rules are meant to keep the space running and keep the members happy. These rules were proposed and voted on during our Member Meetings; they can be subject to change and new rules may be added.
 
-- Treat other members with respect, and help new members get started
-- Leave the space cleaner than you found it
-- Label all of your stuff 
-- Don't use equipment in dangerous ways
-- Notify the group when you break a tool (it happens; no worries!), and start to research how to fix it
-Rules of the space
+# General Rules
+- Be excellent to each other
 
-1. Be excellent to each other
-- Try to be aware of the information
+
+
+
+- Be aware of the information posted in the mailing list and Whatsapp group
 - Members can invite non-members to visit the space and guide them around. If the visits becomes frequent, the non-member should be invited to become a member.
-- Try to teach what you know when you have the time
+
 - Members have access the space 24/7*
 - Do not treat the makerspace like your home; it is a shared space. Sleeping anywhere in the space is forbidden.
 - Workbenches should be completely clean when you leave - be considerate for the next user. 
@@ -21,6 +20,7 @@ Rules of the space
 - If you're doing something major, ask the mailing list first.
 - Keep your bookings of equipment updated. Cancel or free up time for others.
 - If you want to lend or donate a tool or equipment to the space, tell the member in charge of the inventory so it´s listed and labeled.
+
 - If you are the last person leaving the Makerspace, make sure all windows and doors are closed and locked, the lights are off, and all heating tools are unplugged (soldering irons, hot glue guns, 3D printers, etc.)
 - all lights are closed
 - the heater is closed
@@ -35,5 +35,5 @@ Try to be aware of the communication streams and tasks within the makerspace, if
 Join Made google group:
 https://groups.google.com/forum/?fromgroups&hl=en#!forum/made-makerspace
 
-# Workshop rules
+## Workshop rules
 All members have the right to run workshops in the space, given that they notify the other members in advance.
