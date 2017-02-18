@@ -16,12 +16,13 @@
 
 **Policies and Rules**
 
-- [[Policies]]
+- [[Made Policies]]
 - [[Running a Workshop]]
 - [[Using the Equipment]]
-- [[Rules]]
+- [[General Rules]]
 
-**Resources**
+**Member Resources**
 
 - [[Communication]]
-- [[Buying Stuff]]
+- [[Where to Buy Stuff]]
+- [[Guides and Tutorials]]
