@@ -1,5 +1,6 @@
 # Checklist for New Members #
 As a new member, it can take some time before you get started on a new project, as there are always questions about the equipment, materials, rules, etc. To help get new members started as quickly as possible, we **highly recommend** that you complete each item on this list:
+
 1. Thoroughly read the "Welcome to Made" email that you received after you signed up
 - Request to join the Made Whatsapp group, Google Group, and Trello team
 - Send out a *Hello, Made!* message to the Whatsapp Group including a short introduction and a list of what you are interested in making 
@@ -51,4 +52,7 @@ If you need to buy something for a project, often times another member has mater
 
 # Equipment Guides and Tutorials #
 
--[[Laser Cutter Manual]]
+- [[Laser Cutter Manual]]
+- [[3D Printer Manual]]
+- [[CNC Manual]]
+- [[Power Tools Manual]]
