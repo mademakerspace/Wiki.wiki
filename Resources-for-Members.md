@@ -44,4 +44,4 @@ If you need to buy something for a project, often times another member has mater
 
 # Equipment Guides and Tutorials #
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis.
+-[[Laser Cutter Manual]]
