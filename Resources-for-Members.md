@@ -24,10 +24,10 @@ To join the Forum, you must visit [this link](https://groups.google.com/forum/#!
  
 ### Trello
 #### Member projects Trello board
-**Project-related comments and questions** can be discussed on our *[Member projects Trello board](https://trello.com/b/epk6qgbY/member-projects)*. See below for instructions on how to use Trello.
+**Project-related comments and questions** can be discussed on our *[Member projects Trello board](https://trello.com/b/epk6qgbY/member-projects)*. [Click here](https://trello.com/c/7umGWipt/87-how-to-use-this-trello-board) for instructions on how to use the Member projects board.
 
 #### Meeting topics Trello board
-**Topics related to Made policy** can be added to our *[Meeting topics Trello board](https://trello.com/b/0nEPTu2H/meeting-topics)*. These topics will be addressed in the monthly [Member Meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings). See below for instructions on how to use Trello.
+**Topics related to Made policy** can be added to our *[Meeting topics Trello board](https://trello.com/b/0nEPTu2H/meeting-topics)*. These topics will be addressed in the monthly [Member Meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings). [Click here](https://trello.com/c/6saF2R9X/50-how-to-use-this-trello-board) for instructions on how to use the Meeting topics board.
 
 #### How to Use Trello 
 Check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is a Trello invitation link. After you have created a Trello account and accepted the invitation to join the Made Trello Team, you will be able to see Made's private Trello boards and add your own content. For a quick video introduction to Trello, [click here](http://help.trello.com/article/899-getting-started-video-demo).
