@@ -15,7 +15,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 MADE is located in the Lehmann factory- an old industrial building in the heart of Barcelona which for years has been home to different spaces for designers, artists, and makers. You can find us at [159, Carrer Consell de Cent]https://www.google.es/maps/place/MADE+Makerspace/@41.3828491,2.1543339,15z/data=!4m2!3m1!1s0x0:0x1de1dbcc11d6cda9?sa=X&ved=0ahUKEwju-bHPlpzSAhXKWBoKHSIODjUQ_BIIdzAO) behind the big brown wooden doors. Our space is located on the first floor up the stairs on your left. 
 
 ## Public transportation ##
-To get to Made on public transport, you can easily walk from:
+To get to Made via public transportation:
 - L1 Metro stop Urgell or Rocafort
 - L5 Metro stop Hospital Clinic
 - Bus H10 stop Mallorca-Viladomat
