@@ -44,3 +44,9 @@ If you are unable to attend our recurring tours on Monday evenings, you can send
 - You can send us an email at info@made-bcn.org
 - You can call us at +34 935 314 044
 - You can send us a letter at  C. Consell de cent, 159 / Escalera izquierda, Principal B / 08015 Barcelona, Spain
+
+# Social Media #
+- Check out our [Facebook page](https://www.facebook.com/made.bcn)
+- Follow us on our Twitter [@made_bcn](https://twitter.com/made_bcn)
+- Have a look at our [Members' projects](https://trello.com/b/epk6qgbY/member-projects)
+- See our [Pinterest page]()
