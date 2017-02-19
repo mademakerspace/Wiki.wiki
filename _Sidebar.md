@@ -6,6 +6,7 @@
 - [Frequently Asked Questions](About-Made#frequently-asked-questions)
 - [Visit Us](About-Made#visit-us)
 - [Contact Us](About-Made#contact-us)
+- [Social Media](About-Made#social-media)
 
 **Membership**
 - [About Made Members](Membership#about-made-members)
