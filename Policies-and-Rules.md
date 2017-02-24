@@ -10,6 +10,7 @@ All members have the right to run workshops in the space, given that they notify
 
 # Using the Equipment #
 
+
 # General Rules #
 - Be excellent to each other
 - Be aware of the information posted in the mailing list and Whatsapp group
@@ -24,17 +25,14 @@ All members have the right to run workshops in the space, given that they notify
 - Keep your bookings of equipment updated. Cancel or free up time for others.
 - If you want to lend or donate a tool or equipment to the space, tell the member in charge of the inventory so it´s listed and labeled.
 - If you are the last person leaving the Makerspace, make sure all windows and doors are closed and locked, the lights are off, and all heating tools are unplugged (soldering irons, hot glue guns, 3D printers, etc.)
-- all lights are closed
-- the heater is closed
-- tables are clean
-- floor is clean
-- items are where they are supposed to be
-- close the door using the key
+ - all lights are closed
+ - the heater is closed
+ - tables are clean
+ - floor is clean
+ - items are where they are supposed to be
+ - close the door using the key
+- Try to be aware of the communication streams and tasks within the makerspace, if you can, collaborate picking tasks from the Trello board: 
 
-Try to be aware of the communication streams and tasks within the makerspace, if you can, collaborate picking tasks from the Trello board: 
-
-Join Made google group:
-https://groups.google.com/forum/?fromgroups&hl=en#!forum/made-makerspace
 
 # Member Meetings #
 **What:** A monthly meeting for the members of Made get together and chat.
