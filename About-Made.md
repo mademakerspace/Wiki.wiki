@@ -4,11 +4,11 @@ Made is a flexible space where artists, designers, inventors, entrepreneurs, cre
 
 ### Our Mission ###
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis.
+Our makerspace exists to enable, educate, empower, and connect people who want to make something beautiful. We believe that if you can dream it, you can make it- and you shouldn't have to empty your bank account in the process! We want to spread the maker mindset by helping new makers bring their project ideas to life. 
 
 ### History of Made ###
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. 
+Made was created in 2013 by <names>. The founders saw that Barcelona needed a place for xyz, and decided to create a non-profit organization. Made was originally located in the basement of [MOB](http://www.mob-barcelona.com/) on C. Bailen, 11 (bajos), but we moved to our current location in the summer of 2014. 
 
 # The Location #
 
@@ -48,7 +48,13 @@ Made has a sizable collection of hand tools and power tools, as well as some lar
 
 # Frequently Asked Questions #
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. Nullam mauris nisi, sagittis nec interdum at, sagittis placerat ligula. Mauris vel justo lectus. Pellentesque risus dolor, viverra eu purus eu, aliquam posuere purus. Vestibulum vitae massa condimentum, ultricies tellus bibendum, sodales magna. Vestibulum scelerisque, ipsum eget sollicitudin ornare, ante justo eleifend nunc, eget gravida dui magna id justo. Cras luctus, nulla quis aliquam consectetur, ligula ante condimentum nibh, nec aliquet mi dui vitae nulla. Morbi est tortor, dictum eu erat sit amet, aliquet consectetur libero. Mauris vehicula neque et vestibulum convallis. Nullam fringilla sollicitudin lorem at hendrerit. Fusce enim nisi, faucibus vel malesuada quis, fermentum id arcu. Etiam feugiat nulla at dolor condimentum hendrerit.
+- How much does membership cost?
+A monthly membership costs about the same as a coffee per day at 35 euros per month. You can sign up for one month, and after you get hooked on making you can set up an automatic recurring payment ;-) If you would like to have a fixed desk and extra storage space, you can pay 45 euro more (80 per month).
+- How do I pay?
+You can pay via [Paypal](http://made-bcn.org/#pago) to info@made-bcn.org, direct bank transfer to IBAN ES65 3025 0001 18 1433490836 (Asociaciò MADE), [with Bitcoin](https://www.coinbase.com/buttons/ded8c002849cac13c8b6ae1887b0c6b5?code=ded8c002849cac13c8b6ae1887b0c6b5&buttonStyle=custom_small&referrer=made-bcn.org#), or in cash.
+
+Made is a non-profit organization, which means that all donations go directly towards the monthly cost of running the space (rent, electricity, water, repairs, etc.), buying new tools, and improving Made's outreach. 
+
 
 
 # Workshops and Events #
