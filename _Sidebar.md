@@ -8,7 +8,7 @@
 - [Tools and Equipment](About-Made#tools-and-equipment)
 - [Frequently Asked Questions](About-Made#frequently-asked-questions)
 - [Workshops and Events](About-Made#workshops-and-events)
- - [Sign Up for a Workshop](About-Made/#sign-up-for-a-workshop)
+ - [Sign up for a Workshop](About-Made/#sign-up-for-a-workshop)
  - [Organize an Event at Made](https://github.com/mademakerspace/Wiki/wiki/About-Made/#organize-an-event-at-made)
 - [Visit Us](About-Made#visit-us)
 - [Contact](About-Made#contact-us)
