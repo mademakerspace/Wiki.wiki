@@ -4,11 +4,13 @@
  - [Our Mission](About-Made#our-mission)
  - [History of Made](About-Made#history-of-made)
 - [The Location](About-Made#the-location)
+ - [Public Transportation](About-Made#public-transportation)
 - [Tools and Equipment](About-Made#tools-and-equipment)
 - [Frequently Asked Questions](About-Made#frequently-asked-questions)
+- [Workshops and Events](About-Made#workshops-and-events)
 - [Visit Us](About-Made#visit-us)
-- [Contact Us](About-Made#contact-us)
-- [Social Media](About-Made#social-media)
+- [Contact](About-Made#contact-us)
+ - [Social Media](About-Made#social-media)
 
 **Membership**
 - [About Made Members](Membership#about-made-members)
