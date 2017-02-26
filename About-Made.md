@@ -71,3 +71,4 @@ If you are unable to attend our recurring tours on Monday evenings, you can send
 - Follow us on our Twitter [@made_bcn](https://twitter.com/made_bcn)
 - Have a look at our [Members' projects](https://trello.com/b/epk6qgbY/member-projects)
 - See our [Pinterest page]()
+- Add our [Google Calendar](https://calendar.google.com/calendar/embed?src=6l9ppc6fipscpnlmpin810ktko%40group.calendar.google.com&ctz=Europe/Madrid) to your schedule
