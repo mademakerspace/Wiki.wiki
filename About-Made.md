@@ -12,9 +12,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 
 # The Location #
 
-MADE is located in the Lehmann factory- an old industrial building in the heart of Barcelona which for years has been home to different spaces for designers, artists, and makers. You can find us at [159, Carrer Consell de Cent](https://www.google.es/maps/place/MADE+Makerspace/@41.3828491,2.1543339,15z/data=!4m2!3m1!1s0x0:0x1de1dbcc11d6cda9?sa=X&ved=0ahUKEwju-bHPlpzSAhXKWBoKHSIODjUQ_BIIdzAO) behind the big brown wooden doors. Our space is located on the first floor up the stairs on your left. 
-
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.596566748137!2d2.1521398514678496!3d41.382849079162845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2e4dc2b5ebd%3A0x1de1dbcc11d6cda9!2sMADE+Makerspace!5e0!3m2!1ses!2ses!4v1487508999086" width="600" height="450" frameborder="0" style="border:0"></iframe>
+MADE is located in the Lehmann factory- an old industrial building in the heart of Barcelona which for years has been home to different spaces for designers, artists, and makers. You can find us at [159, Carrer Consell de Cent](https://www.google.es/maps/place/MADE+Makerspace/@41.3828491,2.1543339,15z/data=!4m2!3m1!1s0x0:0x1de1dbcc11d6cda9?sa=X&ved=0ahUKEwju-bHPlpzSAhXKWBoKHSIODjUQ_BIIdzAO) behind the big brown wooden doors. Our space is located on the first floor, up the first flight of stairs on the left. 
 
 ### Public transportation ##
 To get to Made via public transportation:
@@ -30,7 +28,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 
 # Tools and Equipment #
 
-Made has a sizable collection of hand tools and power tools, as well as some larger equipment:
+Made has a sizable collection of hand tools and power tools, as well as some larger equipment. Below is a (not comprehensive) list of the tools available in our space:
 
 - Band saw, circular saw, jig saws, keyhole saw, hand saws (wood and metal), rasps, files, chisels
 - Belt sanders, disk sander, oscillating spindle sander, hand orbital sanders, rotary grinding wheel
@@ -43,8 +41,9 @@ Made has a sizable collection of hand tools and power tools, as well as some lar
  - MalyanSys M180 
  - Printbot Jr. 
 - **Laser cutters:**
-- Universal Laser Systems Laser Cutting ULS 25-E (50x30cm, 25W) laser cutter
-- SIN SL-530 (50x30cm, 60W) laser cutter
+ - Universal Laser Systems Laser Cutting ULS 25-E (50x30cm, 25W) laser cutter
+ - SIN SL-530 (50x30cm, 60W) laser cutter
+- CNC
 - WiFi, printer, and scanner
 
 # Frequently Asked Questions #
