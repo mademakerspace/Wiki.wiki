@@ -16,7 +16,7 @@ MADE is located in the Lehmann factory- an old industrial building in the heart 
 
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.596566748137!2d2.1521398514678496!3d41.382849079162845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2e4dc2b5ebd%3A0x1de1dbcc11d6cda9!2sMADE+Makerspace!5e0!3m2!1ses!2ses!4v1487508999086" width="600" height="450" frameborder="0" style="border:0"></iframe>
 
-## Public transportation ##
+### Public transportation ##
 To get to Made via public transportation:
 - L1 Metro stop Urgell or Rocafort
 - L5 Metro stop Hospital Clinic
@@ -30,14 +30,22 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 
 # Tools and Equipment #
 
-Made has a sizeable collection of hand tools and power tools, as well as some larger equipment.
-- Band saw, disk sander and basic carpentry tools
-- Soldering irons, multimeters, oscilloscopes, microcontrollers (Arduino and more) and electronic components
-- UP 3D Printer Plus EntresD
-- 3D Printer MalyanSys M180
-- Universal Laser Systems Laser Cutting ULS 25-E (50x30cm, 25W)
-- Laser cutter without SL-530 (50x30cm, 60W)
-- WiFi, printer and scanner
+Made has a sizable collection of hand tools and power tools, as well as some larger equipment:
+
+- Band saw, circular saw, jig saws, keyhole saw, hand saws (wood and metal), rasps, files, chisels
+- Belt sanders, disk sander, oscillating spindle sander, hand orbital sanders, rotary grinding wheel
+- Power drills, cordless drills, Dremel drill, angle grinder, router, assorted bits and rotary tools
+- Soldering irons, heat guns, multi-meters, oscilloscopes, function generators, bench power supplies, micro controllers (Arduino, LittleBits, and more), and lots of electronic components 
+- Wrenches, pliers, screw drivers, scissors, glass cutters, box cutters, tin snips, shears, ratchet, staple gun
+- **3D printers:**
+ - Prusa i3
+ - EntresD UP Plus 
+ - MalyanSys M180 
+ - Printbot Jr. 
+- **Laser cutters:**
+- Universal Laser Systems Laser Cutting ULS 25-E (50x30cm, 25W) laser cutter
+- SIN SL-530 (50x30cm, 60W) laser cutter
+- WiFi, printer, and scanner
 
 # Frequently Asked Questions #
 
@@ -48,9 +56,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 
 Made hosts many types of events- both public and private. For example, our members run the popular *Demolition Zone* workshop, where participants take apart old electronic devices (like printers and microwaves) to learn how they work and how to recycle the motors, LEDs, and sensors for their own projects.
 
-## Sign up for a Workshop ##
-
-## Organize an Event at Made ##
+### Sign up for a Workshop ##
+To sign up for a workshop, contact the event organizer(s) and let them know you are interested. You can see when new events are happening by following us on Twitter [@made_bcn](https://twitter.com/made_bcn), subscribing to our [Facebook page](https://www.facebook.com/made.bcn), or looking at our [Google calendar](https://calendar.google.com/calendar/embed?src=6l9ppc6fipscpnlmpin810ktko%40group.calendar.google.com&ctz=Europe/Madrid).
+### Organize an Event at Made ###
+All Made members can organize events- for free or for profit. Non-members are also able to set up private events, but they need to coordinate with a Made member who will attend the event to assist and supervise. Send us a message at info+events@made-bcn.org to inquire about pricing and availability.
 
 # Visit Us #
 
@@ -58,7 +67,7 @@ Made hosts many types of events- both public and private. For example, our membe
 Made opens its doors to the public every Monday evening at 19:00 and again at 20:00. Anyone is welcome to visit the space (for free) to see our space, ask questions, meet the members, make a donation, become a member, or just to and feed your curiosity! We ask that visitors please try to be punctual.
 
 ### Schedule a Visit ###
-If you are unable to attend our recurring tours on Monday evenings, you can send an email to info@made-bcn.org with the subject line:  "Schedule a visit for [date|time]"
+If you are unable to attend our recurring tours on Monday evenings, you can send an email to info+visits@made-bcn.org with the subject line:  "Schedule a visit for [date|time]"
 
 # Contact Us #
 
