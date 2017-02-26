@@ -43,6 +43,15 @@ Made has a sizeable collection of hand tools and power tools, as well as some la
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. Nullam mauris nisi, sagittis nec interdum at, sagittis placerat ligula. Mauris vel justo lectus. Pellentesque risus dolor, viverra eu purus eu, aliquam posuere purus. Vestibulum vitae massa condimentum, ultricies tellus bibendum, sodales magna. Vestibulum scelerisque, ipsum eget sollicitudin ornare, ante justo eleifend nunc, eget gravida dui magna id justo. Cras luctus, nulla quis aliquam consectetur, ligula ante condimentum nibh, nec aliquet mi dui vitae nulla. Morbi est tortor, dictum eu erat sit amet, aliquet consectetur libero. Mauris vehicula neque et vestibulum convallis. Nullam fringilla sollicitudin lorem at hendrerit. Fusce enim nisi, faucibus vel malesuada quis, fermentum id arcu. Etiam feugiat nulla at dolor condimentum hendrerit.
 
+
+# Workshops and Events #
+
+Made hosts many types of events- both public and private. For example, our members run the popular *Demolition Zone* workshop, where participants take apart old electronic devices (like printers and microwaves) to learn how they work and how to recycle the motors, LEDs, and sensors for their own projects.
+
+## Sign Up for a Workshop ##
+
+## Organize an Event at Made ##
+
 # Visit Us #
 
 ### Monday Evening Open Doors ###
@@ -57,7 +66,7 @@ If you are unable to attend our recurring tours on Monday evenings, you can send
 - You can call us at +34 935 314 044
 - You can send us a letter at  C. Consell de cent, 159 / Escalera izquierda, Principal B / 08015 Barcelona, Spain
 
-# Social Media #
+## Social Media ##
 - Check out our [Facebook page](https://www.facebook.com/made.bcn)
 - Follow us on our Twitter [@made_bcn](https://twitter.com/made_bcn)
 - Have a look at our [Members' projects](https://trello.com/b/epk6qgbY/member-projects)
