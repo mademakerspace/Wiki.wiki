@@ -48,7 +48,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor a
 
 Made hosts many types of events- both public and private. For example, our members run the popular *Demolition Zone* workshop, where participants take apart old electronic devices (like printers and microwaves) to learn how they work and how to recycle the motors, LEDs, and sensors for their own projects.
 
-## Sign Up for a Workshop ##
+## Sign up for a Workshop ##
 
 ## Organize an Event at Made ##
 
