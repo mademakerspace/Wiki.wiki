@@ -4,11 +4,25 @@ Made is a flexible space where artists, designers, inventors, entrepreneurs, cre
 
 ### Our Mission ###
 
-Our makerspace exists to enable, educate, empower, and connect people who want to make something beautiful. We believe that if you can dream it, you can make it- and you shouldn't have to empty your bank account in the process! We want to spread the maker mindset by helping new makers bring their project ideas to life. 
+Our makerspace exists to enable, educate, empower, and connect people who want to create something. We believe that if you can dream it, you can make it- and you shouldn't have to empty your bank account in the process! We want to spread the maker mindset by helping new makers bring their project ideas to life. 
+We don't place any limits on the kind of projects you can create inside of MADE. If it is mostly legal, does not explode or set the space on fire, then you can come and create it !
 
 ### History of Made ###
 
-Made was created in 2013 by <names>. The founders saw that Barcelona needed a place for xyz, and decided to create a non-profit organization. Made was originally located in the basement of [MOB](http://www.mob-barcelona.com/) on C. Bailen, 11 (bajos), but we moved to our current location in the summer of 2014. 
+Made was created in 2013, as a shared idea by James Brazil, Camilo Valdivia and Ugo Riboni, with tons of input and support from Cecilia Tham, while they were all working out of the MOB coworking space which Cecila directed.
+
+Each of the founders, for different reasons, felt the need for a space where they could work on projects related to technology, art and generally have the equipment to experiment with turning ideas and concepts into reality, openly and together with a community of like minded people. 
+
+At the time Barcelona had a few commercial spaces with the right equipment, a large FabLab with excellent machines that for various reasons was really hard to access by the public, and a few tiny hackerspaces mostly connected to the squatter movement. None of these spaces fit their needs and this presented the opportunity to create something new.
+
+The initial idea to create a fabrication and prototyping space as part of MOB, but it became clear as soon as the planning started that having a fully independent entity was necessary to ensure that the project could grow in any direction the community wanted, independently of the intentions of the founders. In fact placing the community first and taking decisions as democratically as possible was one of the factors that contributed to attract the solid group of initial users that allowed the space to survive during the set up phase.
+
+Cecilia and MOB were very supportive of the idea and allowed MADE to use part of the basement at MOB, initially for free and then with a progressively increasing rental fee, until it had enough members to sustain itself and keep growing (roughly six months later). The contact with MOB was also essential in providing the amount of exposure needed to attract more smart and creative people to join our ranks.
+
+In 2014 we started renting a laser cutter from the fine people at Laser Project and this provided us with another big influx of members, excited by the possibilities of the machine.
+
+With a growing user base, and limited by the opening times of MOB and the security implications of sharing a space with another organization, we decided to find a new home in the summer of 2014. 
+Fabrica Lehmann ended up being our choice and we moved in in June, with finally a space we could fully control and that would allow us room to grow under our own terms.
 
 # The Location #
 
@@ -23,8 +37,6 @@ To get to Made via public transportation:
 - Bus 20 stop Viladomat-Avinguda Roma
 - Bus 50 stop Corts Catalanes, 493
 - Bus 59 stop Casanova-Consell de Cent
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tristique dolor at vehicula sagittis. Etiam accumsan dui vitae orci varius, id tempus elit porta. Integer quis libero quam. Sed ex nisl, maximus ut tincidunt eget, hendrerit id felis. 
 
 # Tools and Equipment #
 
@@ -47,16 +59,19 @@ Made has a sizable collection of hand tools and power tools, as well as some lar
 - WiFi, printer, and scanner
 
 # Frequently Asked Questions #
-####What type of organization is Made?####
+
+#### What type of organization is Made? ####
+
 Made is a non-profit organization, which means that all donations go directly towards the monthly cost of running the space (rent, electricity, water, repairs, etc.), buying new tools, and improving Made's outreach. 
-####How much does membership cost?####
+
+#### How much does membership cost? ####
 A monthly membership costs about the same as a coffee per day at 35 euros per month. You can sign up for one month, and after you get hooked on making you can set up an automatic recurring payment ;-) If you would like to have a fixed desk and extra storage space, you can pay 45 euro more (80 per month).
-####How can I make payments/donations?####
+
+#### How can I make payments/donations? ####
 You can pay via [Paypal](http://made-bcn.org/#pago) to info@made-bcn.org, direct bank transfer to IBAN ES65 3025 0001 18 1433490836 (Asociaciò MADE), [with Bitcoin](https://www.coinbase.com/buttons/ded8c002849cac13c8b6ae1887b0c6b5?code=ded8c002849cac13c8b6ae1887b0c6b5&buttonStyle=custom_small&referrer=made-bcn.org#), or in cash.
-####Do I need to know *XYZ* to become a member?####
+
+#### Do I need to be an expert in XYZ to become a member? ####
 Anyone is welcome to join! You don't need to have any experience in a particular area- our members are typically highly motivated autodidacts who are happy to share their experience and knowledge with others. 
-
-
 
 # Workshops and Events #
 
