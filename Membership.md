@@ -1,7 +1,9 @@
 # About Made Members
+
 Made has members from all different walks of life; graphic designers, scientists, artists, engineers, musicians, architects, programmers, unemployed, and much more! We have members from many different countries and most of us speak several languages- our community is as knowledgeable as it is diverse!
 
 # Membership Benefits #
+
 All members have the right to...
 - use the tools, unclaimed i.e. spare materials, and the common space
 - attend [member meetings](https://github.com/mademakerspace/Wiki/wiki/Member-Meetings) and participate in discussions/votes
@@ -12,6 +14,9 @@ All members have the right to...
 
 # Types of Membership #
 
+- **Standard membership **(35 euros per month)
+- **Private desk **(35 + 45 euros per month)
+- **Private room with 3-4 desks** (inquire about private room pricing at info@made-bcn.org)
 # Become a Member #
 Do you have a pet project that you've been delaying for ages, or an idea that has been knocking around your brain for far too long? Made is always looking for new recruits! It doesn't matter what your background is or how much you know, as long as you have the right attitude.
 
@@ -19,8 +24,9 @@ What does it take to become a member of Made? Firstly, you need to come visit us
 
 # New Member FAQs #
 
-### I just signed up to Made! What do I do now?
-A good place for you to start is the [Checklist for New Members](Resources-for-Members#checklist-for-new-members). This list will help you to become integrated into our community, get ideas for a project, and start making stuff!
+### I just signed up to Made... What do I do now?
+
+Welcome to the team! A good place for you to start is the [Checklist for New Members](Resources-for-Members#checklist-for-new-members). This list will help you to become integrated into our community, get ideas for a project, and start making stuff!
 
 ### Who can teach me how to use [tool|program|etc.]?
 
