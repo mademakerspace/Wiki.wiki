@@ -2,12 +2,13 @@
 As a new member, it can take some time before you get started on a new project, as there are always questions about the equipment, materials, rules, etc. To help get new members started as quickly as possible, we **highly recommend** that you complete each item on this list:
 
 1. Thoroughly read the "Welcome to Made" email that you received after you signed up
-- Request to join the Made Whatsapp group, Google Group, and Trello team
-- Send out a *Hello, Made!* message to the Whatsapp Group including a short introduction and a list of what you are interested in making 
-- Look through the projects on our [Trello Member Projects board](https://trello.com/b/epk6qgbY/member-projects). If you click on a card, it will bring up more details about that project. You can see what types of projects other members are working on, as well as adding your own ideas to the "Ideas for future projects" list.
-- Read the [Policies and Rules](Policies-and-Rules) wiki page... actually, go ahead and read the whole wiki.
-- Come to the space on different days of the week; you should meet and introduce yourself to as many of the other members as possible!
-- Pick a project, buy the materials, ask questions, and start making!
+2. Request to join the Made Whatsapp group, Google Group, and Trello team
+3. Send out a *Hello, Made!* message to the Whatsapp Group including a short introduction and a list of what you are interested in making.
+4. Look through the projects on our [Trello Member Projects board](https://trello.com/b/epk6qgbY/member-projects). If you click on a card, it will bring up more details about that project. You can see what types of projects other members are working on, as well as adding your own ideas to the "Ideas for future projects" list.
+5. Read the [Policies and Rules](Policies-and-Rules) wiki page... actually, go ahead and read the whole wiki.
+6. Come to the space on different days of the week; you should meet and introduce yourself to as many of the other members as possible.
+7. Pick a project, buy the materials, ask questions, and start making!
+8. Keep making beautiful things- if you need a helping hand, just ask a fellow Made member.
 
 # Communication #
 Made members use several ways to communicate with each other, but the main channels are: Whatsapp, Google Group forum, and Trello. Members are encouraged to participate in discussions and to search through old posts before starting a new thread. As we have an international community here at Made, you can write in whichever language is most comfortable for you!
