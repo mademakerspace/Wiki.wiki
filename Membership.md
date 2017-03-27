@@ -20,7 +20,7 @@ What does it take to become a member of Made? Firstly, you need to come visit us
 # New Member FAQs #
 
 ### I just signed up to Made! What do I do now?
-A good place for you to start is the [New Member Checklist](New-Member-Checklist). This list will help you to become integrated into our community, get ideas for a project, and start making stuff!
+A good place for you to start is the [Checklist for New Members](Resources-for-Members#checklist-for-new-members). This list will help you to become integrated into our community, get ideas for a project, and start making stuff!
 
 ### Who can teach me how to use [tool|program|etc.]?
 
