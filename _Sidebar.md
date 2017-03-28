@@ -9,7 +9,7 @@
 - [Frequently Asked Questions](About-Made#frequently-asked-questions)
 - [Workshops and Events](About-Made#workshops-and-events)
   - [Sign up for a Workshop](About-Made/#sign-up-for-a-workshop)
-  - [Organize an Event at Made](https://github.com/mademakerspace/Wiki/wiki/About-Made/#organize-an-event-at-made)
+  - [Organize an Event at Made](About-Made/#organize-an-event-at-made)
 - [Visit Us](About-Made#visit-us)
 - [Contact](About-Made#contact-us)
   - [Social Media](About-Made#social-media)
