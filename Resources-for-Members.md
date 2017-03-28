@@ -1,3 +1,7 @@
+<p align="center">
+  <img src='https://github.com/mademakerspace/Wiki/blob/master/img/wiki_resources.png'></img>
+</p>
+
 # Checklist for New Members #
 As a new member, it can take some time before you get started on a new project, as there are always questions about the equipment, materials, rules, etc. To help get new members started as quickly as possible, we **highly recommend** that you complete each item on this list:
 
