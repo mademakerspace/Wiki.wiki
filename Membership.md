@@ -1,3 +1,7 @@
+<p align="center">
+  <img src='https://github.com/mademakerspace/Wiki/blob/master/img/wiki_membership.png'></img>
+</p>
+
 # About Made Members
 
 Made has members from all different walks of life; graphic designers, scientists, artists, engineers, musicians, architects, programmers, unemployed, and much more! We have members from many different countries and most of us speak several languages- our community is as knowledgeable as it is diverse!
