@@ -1,3 +1,7 @@
+<p align="center">
+  <img src='https://github.com/mademakerspace/Wiki/blob/master/img/wiki_about_made.svg.png'></img>
+</p>
+
 # Introduction to Made #
 
 Made is a flexible space where artists, designers, inventors, entrepreneurs, creative, engineers, makers, fabbers, and hackers can develop their own projects together. We facilitate the development of open and distributed learning community, co-production, collaboration, and entrepreneurial activities. Our organization is a cultural non-profit association. Membership payments are used to pay the rent and for the maintenance of the space equipment. 
