@@ -1,10 +1,10 @@
 **About Made**
 
 - [Introduction to Made](About-Made#introduction-to-made)
- - [Our Mission](About-Made#our-mission)
- - [History of Made](About-Made#history-of-made)
+  - [Our Mission](About-Made#our-mission)
+  - [History of Made](About-Made#history-of-made)
 - [The Location](About-Made#the-location)
- - [Public Transportation](About-Made#public-transportation)
+  - [Public Transportation](About-Made#public-transportation)
 - [Tools and Equipment](About-Made#tools-and-equipment)
 - [Frequently Asked Questions](About-Made#frequently-asked-questions)
 - [Workshops and Events](About-Made#workshops-and-events)
