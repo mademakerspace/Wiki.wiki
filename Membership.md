@@ -18,8 +18,8 @@ All members have the right to...
 
 # Types of Membership #
 
-- **Standard membership **(35 euros per month)
-- **Private desk **(35 + 45 euros per month)
+- **Standard membership** (35 euros per month)
+- **Private desk** (35 + 45 euros per month)
 - **Private room with 3-4 desks** (inquire about private room pricing at info@made-bcn.org)
 # Become a Member #
 Do you have a pet project that you've been delaying for ages, or an idea that has been knocking around your brain for far too long? Made is always looking for new recruits! It doesn't matter what your background is or how much you know, as long as you have the right attitude.
