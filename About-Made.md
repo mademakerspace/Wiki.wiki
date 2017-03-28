@@ -1,5 +1,5 @@
 <p align="center">
-  <img src='https://github.com/mademakerspace/Wiki/blob/master/img/wiki_about_made.svg.png'></img>
+  <img src='https://github.com/mademakerspace/Wiki/blob/master/img/wiki_about_made.png'></img>
 </p>
 
 # Introduction to Made #
