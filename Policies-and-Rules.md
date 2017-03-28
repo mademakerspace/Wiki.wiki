@@ -1,3 +1,7 @@
+<p align="center">
+  <img src='https://github.com/mademakerspace/Wiki/blob/master/img/wiki_rules.png'></img>
+</p>
+
 # Made Policies #
 
 Made is a non-profit organization and it is entirely run by its members, on a volunteer basis.
