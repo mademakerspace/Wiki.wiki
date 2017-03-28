@@ -18,9 +18,9 @@ All members have the right to...
 
 # Types of Membership #
 
-- **Standard membership** (35 euros per month)
-- **Private desk** (35 + 45 euros per month)
-- **Private room with 3-4 desks** (inquire about private room pricing at info@made-bcn.org)
+- **Standard membership** (35 euros per month) These members can use the common areas to work on their projects, but they must tidy everything away before they leave.
+- **Dedicated desk** (35 + 45 euros per month) A dedicated desk allows members to have their own personal table [approximately 150 by 75cm] which they can use set up a daily work space, work on big projects, store materials, or anything else! 
+- **Dedicated room with 3-4 desks** (inquire about private room pricing at rooms+info@made-bcn.org) A private room is a 15 to 25 square meter room that is ideal for a small group who want to combine the freedom of a makerspace with the privacy of an isolated room. This could be perfect for a budding startup, small company, mini lab, or hacker office.
 # Become a Member #
 Do you have a pet project that you've been delaying for ages, or an idea that has been knocking around your brain for far too long? Made is always looking for new recruits! It doesn't matter what your background is or how much you know, as long as you have the right attitude.
 
