@@ -34,7 +34,7 @@ Welcome to the team! A good place for you to start is the [Checklist for New Mem
 
 ### Who can teach me how to use [tool|program|etc.]?
 
-Many of our members know how to use different tools and would be happy to show you how to use them! Often times there are several new members who want to learn the same skill, so to avoid repetition we ask that new members start a new thread in the [mailing list or Whatsapp group](Resources-for-Members#communication) to decide which day/time would be best to meet.
+Many of our members know how to use different tools and would be happy to show you how to use them! Often times there are several new members who want to learn the same skill, so to avoid repetition we ask that new members start a new thread in the [mailing list or Whatsapp group](Resources-for-Members#communication) to decide which day/time would be best to meet. You should always ask if you need help, but also try to avoid overloading one or two members with all of your questions- they also have projects they would like to work on ;-)
 
 ### Where can I leave my stuff?
 
