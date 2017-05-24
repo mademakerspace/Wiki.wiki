@@ -30,17 +30,12 @@ Fabrica Lehmann ended up being our choice and we moved in in June, with finally 
 
 # The Location #
 
-MADE is located in the Lehmann factory- an old industrial building in the heart of Barcelona which for years has been home to different spaces for designers, artists, and makers. You can find us at [159, Carrer Consell de Cent](https://www.google.es/maps/place/MADE+Makerspace/@41.3828491,2.1543339,15z/data=!4m2!3m1!1s0x0:0x1de1dbcc11d6cda9?sa=X&ved=0ahUKEwju-bHPlpzSAhXKWBoKHSIODjUQ_BIIdzAO) behind the big brown wooden doors. Our space is located on the first floor, up the first flight of stairs on the left. 
+MADE is located in the Plaza de la Vidriera in the Sants district; you can find us at [Carrer de la Noguera Pallaresa, 61, Bajos, 08014 Barcelona](https://goo.gl/maps/6PtnRijGczE2).
 
 ### Public transportation ##
 To get to Made via public transportation:
-- L1 Metro stop Urgell or Rocafort
-- L5 Metro stop Hospital Clinic
-- Bus H10 stop Mallorca-Viladomat
-- Bus H16 stop Sepúlveda - Viladomat
-- Bus 20 stop Viladomat-Avinguda Roma
-- Bus 50 stop Corts Catalanes, 493
-- Bus 59 stop Casanova-Consell de Cent
+- L1 Metro stop Hostafrancs
+- L5 Metro stop Plaza de Sants
 
 # Tools and Equipment #
 
