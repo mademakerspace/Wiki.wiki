@@ -36,8 +36,10 @@ MADE is located in the Plaza de la Vidriera in the Sants district; you can find 
 
 ### Public transportation ##
 To get to Made via public transportation:
-- L1 Metro stop Hostafrancs
-- L5 Metro stop Plaza de Sants
+- Metro L1 stop Hostafrancs
+- Metro L5 stop Plaza de Sants
+- Bus H12 stop Gran Via-Farell 
+- Bus 50 stop Sants-Premià
 
 # Tools and Equipment #
 
