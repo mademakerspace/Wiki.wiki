@@ -28,6 +28,8 @@ In 2014 we started renting a laser cutter from the fine people at Laser Project 
 With a growing user base, and limited by the opening times of MOB and the security implications of sharing a space with another organization, we decided to find a new home in the summer of 2014. 
 Fabrica Lehmann ended up being our choice and we moved in in June, with finally a space we could fully control and that would allow us room to grow under our own terms.
 
+In 2017, due to a sudden increase in rent from a not-so-nice landlord, Made started the search for a new home. We eventually settled on a much larger space in Sants, and committed to grow the organization into the big and beautiful makerspace we always knew that it could be.
+
 # The Location #
 
 MADE is located in the Plaza de la Vidriera in the Sants district; you can find us at [Carrer de la Noguera Pallaresa, 61, Bajos, 08014 Barcelona](https://goo.gl/maps/6PtnRijGczE2).
