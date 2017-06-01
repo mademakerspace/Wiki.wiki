@@ -68,7 +68,7 @@ Made has a sizable collection of hand tools and power tools, as well as some lar
 Made is a non-profit organization, which means that all donations go directly towards the monthly cost of running the space (rent, electricity, water, repairs, etc.), buying new tools, and improving Made's outreach. 
 
 #### How much does membership cost? ####
-A monthly membership costs about the same as a coffee per day at 35 euros per month. You can sign up for one month, and after you get hooked on making you can set up an automatic recurring payment ;-) If you would like to have a fixed desk and extra storage space, you can pay 45 euro more (80 per month).
+A monthly membership costs about the same as a coffee per day at 35 euros per month. You can sign up for one month, and after you get hooked on making you can set up an automatic recurring payment ;-) If you would like to have a fixed desk and extra storage space, you can pay 65 euro more (100 per month).
 
 #### How can I make payments/donations? ####
 You can pay via [Paypal](http://made-bcn.org/#pago) to info@made-bcn.org, direct bank transfer to IBAN ES65 3025 0001 18 1433490836 (Asociaciò MADE), [with Bitcoin](https://www.coinbase.com/buttons/ded8c002849cac13c8b6ae1887b0c6b5?code=ded8c002849cac13c8b6ae1887b0c6b5&buttonStyle=custom_small&referrer=made-bcn.org#), or in cash.
