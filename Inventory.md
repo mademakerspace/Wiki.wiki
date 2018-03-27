@@ -7,11 +7,14 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 ## 3D Printers
 
 * [[Disamorema]] (Prusa i3 BQ)
-* [[Maiyan System]]
+* [[EntresD UP Plus]]
+* [[MalyanSys M180]]
+* [[Printbot Jr.]]
 
 ## Laser cutters
 
-* Laser cutter 1
-* Laser cutter 2
+* Universal Laser Systems Laser Cutting ULS 25-E (50x30cm, 25W) laser cutter
+* SIN SL-530 (50x30cm, 60W) laser cutter
 
 ## Others
+* CNC, Routers, 2D printers, scanner
