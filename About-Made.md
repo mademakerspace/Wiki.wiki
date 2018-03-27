@@ -61,6 +61,8 @@ Made has a sizable collection of hand tools and power tools, as well as some lar
 - CNC
 - WiFi, printer, and scanner
 
+For detailed information, see [[Inventory]].
+
 # Frequently Asked Questions #
 
 #### What type of organization is Made? ####
