@@ -3,7 +3,7 @@
 | Name          | Disamorema printilo   |
 | Brand         | BQ                    |
 | Model         | [Hephestos - Prusa i3](https://www.bq.com/es/hephestos-prusa)  |
-| Owner         | Pablo                 | 
+| Owner         | [Pablo](https://github.com/PabloCastellano/)                 | 
 | Color         | Black and yellow      |
 | Status        | Working as of 2018-03-27               |
 | Policy        | Any member can use it. Please, repair whatever you break |
