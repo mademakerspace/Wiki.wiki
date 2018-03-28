@@ -7,7 +7,9 @@
 | **Color**         | Black and yellow      |
 | **Status**        | Working as of 2018-03-27               |
 | **Policy**        | Any member can use it. Please, repair whatever you break |
-| **Printer profile** | To be uploaded
+| **Printer profile** | To be uploaded |
+| Printer Area |        |
+
  <img width="300" alt="maya" src="https://github.com/mademakerspace/Wiki/blob/master/img/disamorema.jpg">
 
 ## Story
