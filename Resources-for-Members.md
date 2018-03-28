@@ -20,7 +20,7 @@ Made members use several ways to communicate with each other, but the main chann
 **Time-sensitive communications** should be sent via our *~~Whatsapp~~ Telegram Group*. 
 Examples: *"When is somebody going to open Made today?" "Has anyone seen the [tool]?" "We're doing something cool on [date|time]; you are invited!"*
 
-To join the MADEbcn Whatsapp group, check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is an invitation link. Alternatively, you could nicely ask a veteran member to add you.
+To join the MADEbcn ~~Whatsapp~~ Telegram group, check your inbox for the "Welcome to Made!" email you received from info@made-bcn.org when you first signed up at Made. In the attachment of the email there is an invitation link. Alternatively, you could nicely ask a veteran member to add you.
 
 ### MADE Makerspace Discussion Forum (AKA the Google Group mailing list)
 **Announcements and general questions** should be posted in our *[MADE Makerspace Discussion Forum (AKA the mailing list)](https://groups.google.com/forum/#!forum/made-makerspace)*.
