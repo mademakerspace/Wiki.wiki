@@ -1,5 +1,5 @@
 
-
+|-------------------|-----------------------|
 | **Name**          | Maya                  |
 | **Brand**         | BQ                    |
 | **Model**         | [Hephestos - Prusa i3](https://www.bq.com/es/hephestos-prusa)  |
