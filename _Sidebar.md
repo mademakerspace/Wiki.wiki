@@ -32,7 +32,7 @@
 **Resources for Members**
 - [Checklist for New Members](Resources-for-Members#checklist-for-new-members)
 - [Communication](Resources-for-Members#communication)
-  - [Whatsapp Group](Resources-for-Members#madebcn-whatsapp-group)
+  - [Telegram Group](Resources-for-Members#madebcn-telegram-group)
   - [Discussion Forum](Resources-for-Members#made-makerspace-discussion-forum-aka-the-google-group-mailing-list)
   - [Trello Boards](Resources-for-Members#trello)
 - [Where to Buy Stuff](Resources-for-Members#where-to-buy-stuff)
