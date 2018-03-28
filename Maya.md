@@ -1,13 +1,13 @@
 |               |                       |
 |---------------|-----------------------|
-| Name          | Maya                  |
-| Brand         | BQ                    |
-| Model         | [Hephestos - Prusa i3](https://www.bq.com/es/hephestos-prusa)  |
-| Owner         | [Pablo](https://github.com/PabloCastellano/)                 | 
-| Color         | Black and yellow      |
-| Status        | Working as of 2018-03-27               |
-| Policy        | Any member can use it. Please, repair whatever you break |
-| Printer profile | To be uploaded
+| **Name**          | Maya                  |
+| **Brand**         | BQ                    |
+| **Model**         | [Hephestos - Prusa i3](https://www.bq.com/es/hephestos-prusa)  |
+| **Owner**         | [Pablo](https://github.com/PabloCastellano/)                 | 
+| **Color**         | Black and yellow      |
+| **Status**        | Working as of 2018-03-27               |
+| **Policy**        | Any member can use it. Please, repair whatever you break |
+| **Printer profile** | To be uploaded
  <img width="300" alt="maya" src="https://github.com/mademakerspace/Wiki/blob/master/img/disamorema.jpg">
 
 ## Story
