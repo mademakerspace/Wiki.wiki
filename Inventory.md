@@ -6,7 +6,7 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 
 ## 3D Printers
 
-* [[Disamorema]] (Prusa i3 BQ)
+* [[Maya]] (black and yellow BQ Hephestos)
 * [[EntresD UP Plus]]
 * [[MalyanSys M180]]
 * [[Printbot Jr.]]
