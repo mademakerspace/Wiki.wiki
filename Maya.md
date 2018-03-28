@@ -4,7 +4,7 @@
 | **Owner**         | [Pablo](https://github.com/PabloCastellano/)                 | 
 | **Brand**         | BQ                    |
 | **Model**         | [Hephestos - Prusa i3](https://www.bq.com/es/hephestos-prusa)  |
-| **Printer Area** |   220*220*240 mm     |
+| **Printer Area** |   220x220x240 mm     |
 | **Color**         | Black and yellow      |
 | **Status**        | Working as of 2018-03-27               |
 | **Policy**        | Any member can use it. Please, repair whatever you break |
