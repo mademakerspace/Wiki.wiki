@@ -1,4 +1,4 @@
-[BQ Hephestos - Prusa i3]](https://github.com/mademakerspace/Wiki/wiki/maya)
+[BQ Hephestos - Prusa i3](https://github.com/mademakerspace/Wiki/wiki/maya)
 
 Malyan W150
 
