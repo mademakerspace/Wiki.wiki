@@ -12,7 +12,7 @@
 
 ## Story
 
-Pablo never found time to use the printer, which was a pity, so he brought it to MADE so that other members can use it.
+Maya was born in 2016 in Málaga. His owner, Pablo, never found time to it to be honest, which was a pity. In 2017 they moved together to Barcelona and was left in MADE so that other members can use it.
 
 ## How to use it
 
