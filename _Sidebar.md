@@ -38,3 +38,4 @@
 - [Where to Buy Stuff](Resources-for-Members#where-to-buy-stuff)
 - [Equipment Guides and Tutorials](Resources-for-Members#equipment-guides-and-tutorials)
   - [Laser Cutter Manual](Laser-Cutter-Manual)
+  - [3D Printer Manual](3D-Printer-Manual)
