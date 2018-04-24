@@ -15,6 +15,7 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 
 * [[Universal Laser Systems Laser Cutting ULS 25-E|ULS 25-E Laser cutter]] (50x30cm, 25W)
 * [[SIN SL-530|SIN SL-530 Laser cutter]] (50x30cm, 60W)
+* [[Trotec air filter]]
 
 ## Others
 * CNC, Routers, 2D printers, scanner
