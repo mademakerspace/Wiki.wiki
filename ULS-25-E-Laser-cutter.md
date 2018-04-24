@@ -2,7 +2,7 @@
 |-------------------|-----------------------|
 | **Name**          | ULS 25-E              |
 | **Owner**         | MADE                  | 
-| **Brand**         | ULS                   |
+| **Brand**         | Universal Laser Systems (ULS)    |
 | **Model**         | 25-E                  |
 | **Cutting Area**  | 50x30cm               |
 | **Power**         | 25W                   |
