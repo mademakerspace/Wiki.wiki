@@ -13,8 +13,8 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 
 ## Laser cutters
 
-* [[ULS 25-E|Universal Laser Systems Laser Cutting ULS 25-E]] (50x30cm, 25W)
-* [[SIN SL-530|SIN SL-530]] (50x30cm, 60W)
+* [[Universal Laser Systems Laser Cutting ULS 25-E|ULS 25-E Laser cutter]] (50x30cm, 25W)
+* [[SIN SL-530|SIN SL-530 Laser cutter]] (50x30cm, 60W)
 
 ## Others
 * CNC, Routers, 2D printers, scanner
