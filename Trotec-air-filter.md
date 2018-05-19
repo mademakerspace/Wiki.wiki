@@ -18,7 +18,11 @@ Bought in March 2018. Only one of the two turbines work.
 
 ## How to use it
 
-To turn on the filter, push the "on" button for 2 seconds. Then keep an eye on the smoke level inside the machine. If it's too much pause the cut for a bit. And when you are done wait for all the smoke to clear (it might take 5-10 seconds) before you open the door.
+To turn on the filter, push the "on" button for 2 seconds. 
+
+Maximum ventilation capacity is 400m³. We recommend setting it at 330m³ at first, then keep an eye on the smoke level inside the laser machine. If it's too much, increase the ventilation or pause the cut for a bit.
+
+When you are done wait for all the smoke to clear (it might take 5-10 seconds) before you open the door.
 
 ## Upgrades history
 
