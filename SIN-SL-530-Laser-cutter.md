@@ -25,4 +25,4 @@ This machine can be dangerous and therefore you need to be trained by another me
 
 ## Upgrades history
 
-- RFID payment
+- RFID payment (see https://github.com/mademakerspace/RfidLaserControl)
