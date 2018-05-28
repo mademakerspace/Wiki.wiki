@@ -14,7 +14,11 @@
 
 ## Story
 
-Bought in March 2018. Only one of the two turbines work.
+Bought in March 2018. We believed that only one of the two turbines work but in fact they both do.
+
+One of the two air sensors was clogged and we cleaned it but we suspect the second one is clogged too. To clean it we would have to dismantle the bottom of the machine which is hard to do, so this maintenance operation hasn't been done yet.
+
+Until the sensors are properly fixed the machine is not operating reliably, and generates less airflow than needed.
 
 ## How to use it
 
@@ -26,4 +30,4 @@ When you are done wait for all the smoke to clear (it might take 5-10 seconds) b
 
 ## Upgrades history
 
-- 
+- We replaced the entire filter stack (prefilter, HEPA and carbon) in April 2018.
