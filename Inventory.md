@@ -11,6 +11,7 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 * [[MalyanSys M180]]
 * [[Printbot Jr.]]
 * [[Long 3d printer]]
+* [[Anycubic Kossel]] (delta)
 
 ## Laser cutters
 
