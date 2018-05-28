@@ -7,7 +7,7 @@
 | **Printing Area** | 230x270 mm            |
 | **Color**         | Unknown      |
 | **Status**        | Almost working as of 2018-05-28 |
-| **Policy**        | Unknown |
+| **Policy**        | Any member can use it. Please, repair whatever you break |
 | **Printer profile** | To be uploaded |
 | **Support** | - |
 
