@@ -9,7 +9,8 @@
 | **Color**         | Red and black         |
 | **Status**        | Working as of 2018-04-24 |
 | **Policy**        | Any member who **has been trained** can use it. Pay per hour |
-| **Support**       |                       |
+| **Price**         | 6 EUR/hour = 1 EUR/10min. Pay 30 EUR and get 6 hours instead of 5. |
+| **Support**       | Usually Ugo gives training. |
 
 <img width="300" alt="uls 25-E" src="https://github.com/mademakerspace/Wiki/blob/master/img/inventory/SIN_L530.jpg">
 
