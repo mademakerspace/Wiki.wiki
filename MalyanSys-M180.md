@@ -20,6 +20,9 @@ We need a picture!
 Ugo said on 28th May 2018:
 > AFAIK it has something busted in the control board but everything else is good
 
+Alvaro added:
+> What about to buy a mks base? Is ramps, and we can add any step motor we like
+
 ## Story
 
 To be written.
