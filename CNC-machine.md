@@ -13,15 +13,17 @@
 
 <img width="300" alt="cnc" src="https://github.com/mademakerspace/Wiki/blob/master/img/inventory/CNC_machine.jpg">
 
+# Status
+
+Bartek said on 28th May 2018:
+
+> The > axis ball bearing is broken. I ordered a new one in March.. it's already here at customs and in theory it's cleared so I should get it soon and finally fix the machine
+> Please do not attempt to fix it on your own or use it on your own once it will be fixed without the previous training
+> no need for paying anyone to fix it. I'm already on it. It just takes ages. This is what happens when you have shitty machines from China and you have to wait ages for the parts (even that you paid extra for the 14 days shipment..two months ago)
+
 ## Story
 
 To be written.
-
-Ugo said on 28th May 2018:
-
-> As far as I understand it the bearing on the Z axis is broken. Bartek ordered pieces to fix it but then either the pieces haven't arrived yet or he got busy. Since he was practically the only person who actually understood and used the machine, it remained in whatever state he left it since then.
-
-> I would not be against paying someone to fix it, if Bartek thinks he won't have time/energy to do it soon.
 
 ## How to use it
 
