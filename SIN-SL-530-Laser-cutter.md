@@ -5,7 +5,7 @@
 | **Brand**         | SIN                   |
 | **Model**         | SL-530                |
 | **Cutting Area**  | 50x30cm               |
-| **Power**         | 60W                   |
+| **Power**         | 80W (probably partially depleted) |
 | **Color**         | Red and black         |
 | **Status**        | Working as of 2018-04-24 |
 | **Policy**        | Any member who **has been trained** can use it. Pay per hour |
