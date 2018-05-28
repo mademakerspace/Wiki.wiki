@@ -35,6 +35,7 @@
   - [Telegram Group](Resources-for-Members#madebcn-telegram-group)
   - [Discussion Forum](Resources-for-Members#made-makerspace-discussion-forum-aka-the-google-group-mailing-list)
   - [Trello Boards](Resources-for-Members#trello)
+- [Inventory](Inventory)
 - [Where to Buy Stuff](Resources-for-Members#where-to-buy-stuff)
 - [Equipment Guides and Tutorials](Resources-for-Members#equipment-guides-and-tutorials)
   - [Laser Cutter Manual](Laser-Cutter-Manual)
