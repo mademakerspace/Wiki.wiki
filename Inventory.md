@@ -18,4 +18,5 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 * [[Trotec air filter]]
 
 ## Others
-* CNC, Routers, 2D printers, scanner
+* [[CNC machine]]
+* Routers, 2D printers, scanner
