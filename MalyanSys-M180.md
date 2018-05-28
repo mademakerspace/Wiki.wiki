@@ -15,6 +15,11 @@ We need a picture!
 
 <img width="300" alt="MalyanSys M180" src="https://github.com/mademakerspace/Wiki/blob/master/img/MalyanSys M180.jpg">
 
+## Status
+
+Ugo said on 28th May 2018:
+> AFAIK it has something busted in the control board but everything else is good
+
 ## Story
 
 To be written.
