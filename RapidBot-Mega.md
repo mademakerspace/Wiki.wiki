@@ -6,7 +6,7 @@
 | **Model**         | [Mega](http://www.3dilla.com/makemendel/rapidbot-mega/)  |
 | **Printer Area**  | 750x250x200 mm     |
 | **Color**         | White      |
-| **Status**        | Not working as of 2018-05-28 |
+| **Status**        | Working as of 2018-05-28 |
 | **Policy**        | Any member can use it. Please, repair whatever you break |
 | **Printer profile** | To be uploaded |
 | **Support** | http://www.3dilla.com/makemendel/rapidbot-mega/ |
