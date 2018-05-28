@@ -6,7 +6,7 @@
 | **Model**         | [M180](http://malyansys.com/en/product/m180/)  |
 | **Printing Area** | 230x150x165 mm     |
 | **Color**         | Wooden      |
-| **Status**        | Almost working as of 2018-05-28 |
+| **Status**        | Not working as of 2018-05-28 |
 | **Policy**        | Any member can use it. Please, repair whatever you break |
 | **Printer profile** | To be uploaded |
 | **Support** | http://malyansys.com/en/product/m180/ |
