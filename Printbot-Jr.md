@@ -1,6 +1,6 @@
 |                   |                       |
 |-------------------|-----------------------|
-| **Name**          | Printrbot Jr.a         |
+| **Name**          | Printrbot Jr.     |
 | **Owner**         | Ugo Riboni            | 
 | **Brand**         | Printrbot              |
 | **Model**         | [Jr. v1](https://reprap.org/wiki/Printrbot)  |
