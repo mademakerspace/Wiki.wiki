@@ -9,7 +9,7 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 * [[Maya]] (black and yellow BQ Hephestos)
 * [[EntresD UP Plus]]
 * [[MalyanSys M180]]
-* [[Printbot Jr.]]
+* [[Printbot Jr]]
 * [[RapidBot Mega]] (long)
 * [[Anycubic Kossel]] (delta)
 
