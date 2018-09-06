@@ -22,3 +22,4 @@ Each machine has its own rules. Please read carefully before using it and ask ot
 ## Others
 * [[CNC machine]]
 * Routers, 2D printers, scanner
+* [[Acer projector]]
