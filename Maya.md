@@ -4,9 +4,9 @@
 | **Owner**         | [Pablo](https://github.com/PabloCastellano/)                 | 
 | **Brand**         | BQ                    |
 | **Model**         | [Hephestos - Prusa i3](https://www.bq.com/es/hephestos-prusa)  |
-| **Printer Area**  |   220x220x240 mm     |
+| **Printer Area**  | 220x220x240 mm     |
 | **Color**         | Black and yellow      |
-| **Status**        | Being upgraded as of 2018-03-27 |
+| **Status**        | Working as of 2018-10-01 |
 | **Policy**        | Any member can use it. Please, repair whatever you break |
 | **Printer profile** | To be uploaded |
 | **Support** | https://www.bq.com/es/support/prusa/support-sheet <br> http://reprap.org/wiki/Prusa_i3_Hephestos/es |
@@ -24,5 +24,6 @@ To be written.
 
 ## Upgrades history
 
+- 2018-10-01: Known to be working. Some MADE wizzard figured out how to fine-tune it. Thanks!
 - 2018-03-27: Installed heatbed and upgraded power supply (from 12V 8A to 12V 30A)
 - 2017-12-01: Printer arrives to MADE
