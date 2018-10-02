@@ -18,9 +18,12 @@
 
 Maya was born in 2016 in Málaga. His owner, Pablo, never found time to it to be honest, which was a pity. In 2017 they moved together to Barcelona and was left in MADE so that other members can use it.
 
-## How to use it
-
-To be written.
+## Settings
+* Print Acceleration: 300
+* Travel Acceleration: 300
+* Filament size: 1.75mm
+* Recommended speed: 50 mm/s
+* Nozzle: 0.4 mm
 
 ## Upgrades history
 
