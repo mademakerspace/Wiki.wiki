@@ -55,6 +55,9 @@ If you need to buy something for a project, often times another member has mater
    - [Banggood.com](www.banggood.com). Banggood is a Chinese online marketplace with a large variety of items. They offer several shipping options [typically, the standard shipping takes ~1 month]. This is a popular site among members.
    - [Ebay.com](www.ebay.com). Instead of using the Spanish version of ebay.es, ebay.com has more selection and lower prices. You will often find items for 50% cheaper on Ebay than anywhere else! However, customer service can be bad, shipping can take over a month, and return policies are generally non-existent.
 
+- **3D Printing:** 
+   - [eltucan.es](https://eltucan.es/). Shop in Barcelona located at Carrer Berguedà 7 (Les Corts, close to L'Illa mall) ([see map](https://www.google.es/maps/place/El+tuc%C3%A1n+-+Impresoras+3D+Barcelona/@41.3876266,2.1316669,15z/data=!4m8!1m2!2m1!1seltucan!3m4!1s0x12a4987b9cd9e5e7:0x71f3eb96aef3367d!8m2!3d41.387083!4d2.137828)). They are specialized in 3D Printing stuff and they sell PLA printer filament really cheap for less than 16€/Kg (cheaper than Amazon).
+
 # Equipment Guides and Tutorials #
 
 - [[Laser Cutter Manual]]
